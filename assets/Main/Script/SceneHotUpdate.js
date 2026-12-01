@@ -43,7 +43,7 @@ cc.Class({
             GameConfig.DeviceID = "" + _social.getUUID();
             GameConfig.DeviceIDFA = "" + _social.getIDFA();
 
-            this.lblMsg.string = "正在连接服务器";
+            this.lblMsg.string = "正在选择最优线路";
             this.selectLink = new SelectLink(this.onLoadSprite.bind(this), this.changeHotUrl.bind(this));
 
 

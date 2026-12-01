@@ -81,7 +81,9 @@ export class SelectLink {
             }
         });
 
-        this.changeLocalUrl('http://106.54.59.46/');
+        // 先探测上次保存的线路，失败后再拉取正式线路配置。
+        const serverData = utils.getValue(GameConfig.StorageKey.ServerUrlObj, {});
+        this.selectQuickestUrl(serverData, () => this.selectLinkJSON(0));
     }
 
     selectLinkJSON(index) {
